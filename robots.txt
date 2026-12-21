@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oueddev.github.io/lycee-saint-joseph-saaba/sitemap.xml
